@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<div id="divDetalle" class="row">
+    <div class="col-12">
+        <div class="card mt-3">
+            <div class="card-header">
+                <span class="h4">Detalle de los Planetas</span>
+                <button class="float-end me-2 btn btn-sm btn-danger fw-bold" onclick="cm.setDetalleVisible(true);"><-</button>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <!--<div style="width:156px; height:192px; background-color:black; padding:0px;">
+                        <img id="fotoPersonaje" style="width:100%; height:100%;"/>
+                    </div>-->
+                    <div class="col">
+                        
+                        <div class="row mt-3">
+                            <div class="col-4">
+                                <div class="form-floating">
+                                    <input id="txtNombre" type="text"
+                                           class="form-control" placeholder="Nombre:"/>
+                                    <label for="txtNombre">Nombre:</label>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="form-floating">
+                                    <input id="txtClima" type="text"
+                                           class="form-control" placeholder="Especie:"/>
+                                    <label for="txtClima">Clima:</label>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="form-floating">
+                                    <input id="txtTerreno" type="text"
+                                           class="form-control" placeholder="Genero:"/>
+                                    <label for="txtTerreno">Terreno:</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <h5>Periodos</h5>
+                <div class="row mt-2">
+                    <div class="col-6">
+                        <div class="form-floating">
+                            <input id="txtRotacion" type="text"
+                                   class="form-control" placeholder="Ascendencia:"/>
+                            <label for="txtRotacion">Rotación:</label>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="form-floating">
+                            <input id="txtOrbita" type="text"
+                                   class="form-control" placeholder="Ascendencia:"/>
+                            <label for="txtOrbita">Orbita:</label>
+                        </div>
+                    </div>
+                    
+                </div>
+                <hr>
+                <h5>Características de los Planetas</h5>
+                <div class="row mt-2">
+                    <div class="col-5">
+                        <div class="form-floating">
+                            <input id="txtGravedad" type="text"
+                                   class="form-control" placeholder="Ascendencia:"/>
+                            <label for="txtGravedad">Gravedad:</label>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="form-floating">
+                            <input id="txtPoblacion" type="text"
+                                   class="form-control" placeholder="Ascendencia:"/>
+                            <label for="txtPoblacion">Cantidad de Población:</label>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="form-floating">
+                            <input id="txtSuperficie" type="text"
+                                   class="form-control" placeholder="Ascendencia:"/>
+                            <label for="txtSuperficie">Superficie del Agua:</label>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="divCatalogo" class="row mt-3">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h4>Catálogo de Planetas</h4>
+            </div>
+            <div class="card-body">
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Terreno</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                     <tbody id="tbodyPlanetas">
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

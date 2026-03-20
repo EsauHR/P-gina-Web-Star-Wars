@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<div id="divDetalle" class="row">
+    <div class="col-12">
+        <div class="card mt-3">
+            <div class="card-header">
+                <span class="h4">Detalle de los Vehículos</span>
+                <button class="float-end me-2 btn btn-sm btn-danger fw-bold" onclick="cm.setDetalleVisible(true);"><-</button>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <!--<div style="width:156px; height:192px; background-color:black; padding:0px;">
+                        <img id="fotoPersonaje" style="width:100%; height:100%;"/>
+                    </div>-->
+                    <div class="col">
+                        
+                        <div class="row mt-3">
+                            <div class="col-4">
+                                <div class="form-floating">
+                                    <input id="txtNombre" type="text"
+                                           class="form-control" placeholder="Nombre:"/>
+                                    <label for="txtNombre">Nombre:</label>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="form-floating">
+                                    <input id="txtModelo" type="text"
+                                           class="form-control" placeholder="Especie:"/>
+                                    <label for="txtModelo">Modelo:</label>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="form-floating">
+                                    <input id="txtManofactura" type="text"
+                                           class="form-control" placeholder="Genero:"/>
+                                    <label for="txtManofactura">Manofactura:</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row mt-3">
+                            <div class="col-6">
+                                <div class="form-floating">
+                                    <input id="txtCrew" type="text"
+                                           class="form-control" placeholder="FechaNacimiento:"/>
+                                    <label for="txtCrew">Crew:</label>
+                                </div>
+                            </div>  
+                            
+                            <div class="col-6">
+                                <div class="form-floating">
+                                    <input id="txtClase" type="text"
+                                           class="form-control" placeholder="Ascendencia:"/>
+                                    <label for="txtClase">Clase:</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <h5>Características del Vehículo</h5>
+                <div class="row mt-2">
+                    <div class="col-3">
+                        <div class="form-floating">
+                            <input id="txtCosto" type="text"
+                                   class="form-control" placeholder="Ascendencia:"/>
+                            <label for="txtCosto">Costo:</label>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="form-floating">
+                            <input id="txtCapacidad" type="text"
+                                   class="form-control" placeholder="Ascendencia:"/>
+                            <label for="txtCapacidad">Capacidad de Carga:</label>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="form-floating">
+                            <input id="txtVelocidad" type="text"
+                                   class="form-control" placeholder="Ascendencia:"/>
+                            <label for="txtVelocidad">Velocidad Maxima en Atmosfera:</label>
+                        </div>
+                    </div>
+                    <div class="col-3">
+                        <div class="form-floating">
+                            <input id="txtLongitud" type="text"
+                                   class="form-control" placeholder="Ascendencia:"/>
+                            <label for="txtLongitud">Longitud:</label>
+                        </div>
+                    </div>
+                </div>
+                <hr>
+                <h5>Mas Información de los Vehículos</h5>
+                <div class="row mt-2">
+                    <div class="col-6">
+                        <div class="form-floating">
+                            <input id="txtPasajeros" type="text"
+                                   class="form-control" placeholder="Ascendencia:"/>
+                            <label for="txtPasajeros">Cantidad Pasajeros:</label>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="form-floating">
+                            <input id="txtConsumibles" type="text"
+                                   class="form-control" placeholder="Ascendencia:"/>
+                            <label for="txtConsumibles">Consumibles:</label>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="divCatalogo" class="row mt-3">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h4>Catálogo de Vehículos</h4>
+            </div>
+            <div class="card-body">
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Modelo</th>
+                            <th>Crew</th>
+                            <th>Clase</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                     <tbody id="tbodyVehiculos">
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
